@@ -1,0 +1,72 @@
+{
+  "mode": "manual_chat",
+  "model": "OpenAI Codex chat (exact model ID unavailable)",
+  "requested_per_stratum": 5,
+  "cohort_ids": [
+    "006929e7a1ba566716f7876b170eb55d7e1e2152b0d4a9b03e49bf8eb2f0fbc9",
+    "019322bb36f4206f29108bd2e90fd3f8ddb62d4c5735e6eea04649276b0f3cbb",
+    "050dce2cd97f422c12ed881ae16e3b67a2250c4695a574c4486917f26499e631",
+    "1149e0f1b9c03b12042f62cfd94af51c55e7bf81500abb94e00171975b18a41d",
+    "14fe889507071fb47b2fa4d085b1a7224afabb5e437e9d9709ec67ea40bc6915",
+    "1689806318e25c1a0c13e85ba24570074cbe0b008d4f76876f3a1e8f67fea940",
+    "2298080fbf6bfacb3240a040fd75bf8f81c6d31035aa71f5317643eb3202b9ba",
+    "2874912ca38213e1a77e654b56cf54ab9929a4e4d1fd630783b67441c8e9aa89",
+    "33122c7deb23a3565793605a0f81836c9e2f7bdbb615518093c45d1e31c61b81",
+    "4c114c7cb2b455699062ceb9b6d5d1fd051e39363a3794c3de4fdb91783f230a",
+    "51d6a35e863c6ab1a59cf5316aa4ab1c7c2acce62f47bdda3442e6f8a3bef5e9",
+    "528bdd6641e81231b5d378c7bf6dc81ccb26f2e7c8ca7a5058b0506c173347bf",
+    "52ac5fed3f89d0e2a6fa95ce244e5881ba9cbc52cf56ab3e08c2df0616a8bf49",
+    "587f7fd51603364727a4cb41ea7498dae72b7e6dc45e79241264b94e409e302a",
+    "6e68700ceaafad155b830e9c03e4a81ae3cb4f7e6e477931727ab1b06e6e44e2",
+    "7c0967a0edecdeb858f6c2335965a3f3f94ab8c98ba613734cff30b4a0de107b",
+    "8bc30d695fe0680d2b7668e4bccee1c525d0386955eef5e3ea6f5bb363a2d77a",
+    "8ccc1b340cbcbe2130ab17e2b82a2f8dc34bea95ca5c3763baa869d61603eed3",
+    "8df5419cac757227ac350c4e5d68682992d4fc6d354084a35b76c62b644ed977",
+    "99534cbd6e8ea8749443523adcf79504773f3f3206ef31793924169b615503e7",
+    "a088b6277a9d69fe64e35651dbf5416cc6901704f744c77a6ea2054552d5ff37",
+    "a5797ed88441d31dd0ae29e0cc52cf9f71ba0e2a22873805b4ca0059708a2f15",
+    "b4115062ef5ec567c0112af08e6dcc1c80bf2c141f85d0cec62cc1583c771058",
+    "bebb043422099b27a04b1b63e230503b4cf715b1dadd4962b1d06392e9ca3e61",
+    "d45f11572be07b58717560dc647394d604cd0f757aefaa7a200f11077f557c4b",
+    "d5002c7a4f49eb705def64d46aa326e285e373f6ad05cb990cbaae91d76e60c3",
+    "e4b571db47eff35a3ea693907c7602b19695ddf2e0d7f8f745b37c360fd0840a",
+    "e8329cca561cd3f4728cd82053135cd86222774f9cd60ad501788625f9b1b3b1",
+    "f03ae6fc1223ca2f6f7017f538c8b881495daab89f6385b31f306d719104f51d",
+    "fd53f33a873b7e5111b3b87d3ea6ffbff5af59bc18ceddf8df31f3400722bcd6"
+  ],
+  "models": {
+    "llm": {
+      "macro_f1": 1.0,
+      "negative_precision": 1.0,
+      "negative_recall": 1.0,
+      "coverage": 1.0,
+      "accuracy": 1.0,
+      "flagged": 15,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "n": 30
+    },
+    "tfidf_logreg": {
+      "macro_f1": 0.8642533936651584,
+      "negative_precision": 0.7894736842105263,
+      "negative_recall": 1.0,
+      "coverage": 1.0,
+      "accuracy": 0.8666666666666667,
+      "flagged": 19,
+      "false_negatives": 0,
+      "false_positives": 4,
+      "n": 30
+    },
+    "majority": {
+      "macro_f1": 0.3333333333333333,
+      "negative_precision": 0.5,
+      "negative_recall": 1.0,
+      "coverage": 1.0,
+      "accuracy": 0.5,
+      "flagged": 30,
+      "false_negatives": 0,
+      "false_positives": 15,
+      "n": 30
+    }
+  }
+}

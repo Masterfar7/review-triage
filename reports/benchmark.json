@@ -1,0 +1,119 @@
+{
+  "dataset": "UCI Sentiment Labelled Sentences",
+  "seed": 42,
+  "cleaning": {
+    "input": 3000,
+    "empty_text": 0,
+    "invalid_label": 0,
+    "conflict": 0,
+    "duplicate": 21,
+    "output": 2979
+  },
+  "split": {
+    "train": 1787,
+    "validation": 596,
+    "test": 596
+  },
+  "negative_threshold": 0.48158400023213166,
+  "targets": {
+    "negative_recall": 0.8,
+    "negative_precision": 0.7
+  },
+  "targets_met": true,
+  "models": {
+    "majority": {
+      "macro_f1": 0.3333333333333333,
+      "negative_precision": 0.5,
+      "negative_recall": 1.0,
+      "coverage": 1.0,
+      "accuracy": 0.5,
+      "flagged": 596,
+      "false_negatives": 0,
+      "false_positives": 298,
+      "n": 596
+    },
+    "tfidf_logreg": {
+      "macro_f1": 0.7815815883540249,
+      "negative_precision": 0.7625,
+      "negative_recall": 0.8187919463087249,
+      "coverage": 1.0,
+      "accuracy": 0.7818791946308725,
+      "flagged": 320,
+      "false_negatives": 54,
+      "false_positives": 76,
+      "n": 596
+    }
+  },
+  "by_source": {
+    "amazon": {
+      "macro_f1": 0.8026224982746721,
+      "negative_precision": 0.7850467289719626,
+      "negative_recall": 0.84,
+      "coverage": 1.0,
+      "accuracy": 0.803030303030303,
+      "flagged": 107,
+      "false_negatives": 16,
+      "false_positives": 23,
+      "n": 198
+    },
+    "imdb": {
+      "macro_f1": 0.7737779461917393,
+      "negative_precision": 0.7596153846153846,
+      "negative_recall": 0.797979797979798,
+      "coverage": 1.0,
+      "accuracy": 0.7738693467336684,
+      "flagged": 104,
+      "false_negatives": 20,
+      "false_positives": 25,
+      "n": 199
+    },
+    "yelp": {
+      "macro_f1": 0.7683704453441296,
+      "negative_precision": 0.7431192660550459,
+      "negative_recall": 0.8181818181818182,
+      "coverage": 1.0,
+      "accuracy": 0.7688442211055276,
+      "flagged": 109,
+      "false_negatives": 18,
+      "false_positives": 28,
+      "n": 199
+    }
+  },
+  "paired_accuracy": {
+    "accuracy_delta": 0.28187919463087246,
+    "bootstrap_95_ci": [
+      0.22651006711409397,
+      0.33053691275167785
+    ],
+    "only_local_correct": 222,
+    "only_baseline_correct": 54,
+    "mcnemar_exact_p": 2.337486387223677e-25
+  },
+  "false_negative_examples": [
+    {
+      "source": "imdb",
+      "text": "Full of unconvincing cardboard characters it is blandly written by Edward Chodorov, who also produced, and is surprisingly directed by Jean Negulesco from whom one would expect a great deal more.",
+      "negative_score": 0.22751213630241218
+    },
+    {
+      "source": "imdb",
+      "text": "It failed to convey the broad sweep of landscapes that were a great part of the original.",
+      "negative_score": 0.2576133674186647
+    },
+    {
+      "source": "yelp",
+      "text": "It was attached to a gas station, and that is rarely a good sign.",
+      "negative_score": 0.28058846695629314
+    },
+    {
+      "source": "yelp",
+      "text": "very tough and very short on flavor!",
+      "negative_score": 0.3289812259925483
+    },
+    {
+      "source": "imdb",
+      "text": "His losing his marbles so early in the proceedings is totally implausible and unconvincing.",
+      "negative_score": 0.3404273816971196
+    }
+  ]
+}
